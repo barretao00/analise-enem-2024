@@ -1,0 +1,9 @@
+# Ignora arquivos de cache do Python
+__pycache__/
+
+# Ignora ambientes virtuais
+.venv/
+venv/
+
+# Ignora TUDO que está dentro da pasta DADOS
+DADOS/
